@@ -11,3 +11,7 @@ Lynda:
 8	Foundations of Programming: Data Structures	May 2016 – May 2016	License 3E8A14
 9	Foundations of Programming: Fundamentals	Dec 2015 – Dec 2015	License 4E2063
 10	Foundations of Programming: Databases	        Nov 2015 – Nov 2015	License EB8797
+
+Udemy:
+
+ 1. Completed Learn How To Code: Google's Go (golang) Programming Language on 06/20/2018 as taught by Todd McLeod
